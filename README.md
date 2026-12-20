@@ -3,6 +3,8 @@
 Простой редактор фото и мемов на PyQt6 + Pillow.
 Стеклянный интерфейс в стиле biver stil, фон `boykisser.png`, крупные кнопки.
 
+![kyzpan](screenshot.png)
+
 ## Запуск
 
 Arch Linux:
