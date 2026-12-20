@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=kyzpan
+Name[ru]=kyzpan
+Comment=Simple photo and meme editor
+Comment[ru]=Простой редактор фото и мемов
+Exec=/home/kyz8ka/pro/kyzpan/run_kyzpan.sh
+Icon=/home/kyz8ka/pro/kyzpan/icon.png
+Terminal=false
+Categories=Graphics;2DGraphics;RasterGraphics;
+Keywords=image;editor;photo;graphics;meme;cover;
+StartupNotify=true

@@ -1,0 +1,22 @@
+Источники иконок (скачаны из открытых источников, не нарисованы вручную):
+
+ДАРК ТРИАД:
+tor_browser.png   — Wikimedia Commons: File:Tor Browser icon.svg
+i2p.png           — официальный репозиторий i2p.i2p: installer/resources/i2plogo.png
+
+ИКОНКИ:
+telegram.png      — Wikimedia Commons: File:Telegram logo.svg
+monero.png        — официальный пресс-кит Monero: press-kit/symbols/monero-symbol-on-white-1024.png (monero-project/monero-site)
+mullvad.png       — официальный репозиторий mullvad/mullvadvpn-app: graphics/macOS/icon-512.png
+4chan.png         — Simple Icons: https://cdn.simpleicons.org/4chan
+linux.png         — Wikimedia Commons: File:Tux.svg
+signal.png        — Simple Icons: https://cdn.simpleicons.org/signal
+bitcoin.png       — Simple Icons: https://cdn.simpleicons.org/bitcoin (внутренняя буква B залита белым)
+archlinux.png     — Simple Icons: https://cdn.simpleicons.org/archlinux
+element.png       — Simple Icons: https://cdn.simpleicons.org/element
+protonmail.png    — Wikimedia Commons: File:ProtonMail icon.svg
+simplex.png       — Simple Icons: https://cdn.simpleicons.org/simplex (подписана как Web RAT)
+tails.png         — Simple Icons: https://cdn.simpleicons.org/tails
+youtube.png       — Simple Icons: https://cdn.simpleicons.org/youtube
+
+Все логотипы являются товарными знаками их владельцев.
